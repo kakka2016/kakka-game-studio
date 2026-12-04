@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
-  "updatedAt": "2026-12-01T14:44:24Z",
+  "revision": 2,
+  "updatedAt": "2026-12-04T00:35:38.848Z",
   "apps": [
     {
       "id": "night-block",
@@ -39,9 +39,9 @@
         "異世界工場長"
       ],
       "status": "development",
-      "summary": "ライン増設・改善提案の動作確認済み",
+      "summary": "ライン増設・改善提案に加え、石素材の運搬とポイント付与の動作を確認。",
       "next": "会話イベントと研究開発",
-      "revision": 1
+      "revision": 2
     },
     {
       "id": "fx-prediction",
@@ -75,9 +75,9 @@
       "name": "花牌日和",
       "aliases": [],
       "status": "development",
-      "summary": "基本プレイ確認済み",
-      "next": "牌の絵柄とエンドレスステージ",
-      "revision": 1
+      "summary": "基本プレイを確認。花牌の絵柄を追加し、難易度設定も動作確認済み。",
+      "next": "BGMと効果音の制作・調整。エンドレスステージは引き続き検討。",
+      "revision": 2
     },
     {
       "id": "hiyori-stock-lab",
@@ -116,6 +116,113 @@
       "revision": 1
     }
   ],
-  "entries": [],
-  "changes": []
+  "entries": [
+    {
+      "id": "hanahai-flower-art",
+      "appId": "hanahai-biyori",
+      "kind": "implemented",
+      "title": "花牌の絵柄追加",
+      "summary": "花牌の絵柄を追加済み。",
+      "tags": [
+        "花牌",
+        "素材"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-03T07:15:45Z",
+      "updatedAt": "2026-12-03T07:15:45Z"
+    },
+    {
+      "id": "hanahai-difficulty",
+      "appId": "hanahai-biyori",
+      "kind": "implemented",
+      "title": "難易度設定",
+      "summary": "設定画面から難易度を変更できることを確認。",
+      "tags": [
+        "難易度",
+        "設定"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-03T07:15:45Z",
+      "updatedAt": "2026-12-03T07:15:45Z"
+    },
+    {
+      "id": "hanahai-tile-tap-sound",
+      "appId": "hanahai-biyori",
+      "kind": "tuning",
+      "title": "牌のタップ音",
+      "summary": "牌を置く短い音を調整中。音の立ち上がりに入るノイズを抑える。",
+      "tags": [
+        "効果音"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-03T07:15:45Z",
+      "updatedAt": "2026-12-03T07:15:45Z"
+    },
+    {
+      "id": "hanahai-bgm-and-effects",
+      "appId": "hanahai-biyori",
+      "kind": "planned",
+      "title": "BGMと残りの効果音",
+      "summary": "和楽器とピアノを使ったBGM、牌の消去音とクリア音を用意する予定。",
+      "tags": [
+        "BGM",
+        "効果音"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-03T07:15:45Z",
+      "updatedAt": "2026-12-03T07:15:45Z"
+    },
+    {
+      "id": "slimefactory-stone-transport",
+      "appId": "slimefactory",
+      "kind": "implemented",
+      "title": "石素材の運搬",
+      "summary": "スライムが石素材を運ぶ動作を確認。",
+      "tags": [
+        "素材",
+        "運搬"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-02T07:47:05Z",
+      "updatedAt": "2026-12-02T07:47:05Z"
+    },
+    {
+      "id": "slimefactory-points",
+      "appId": "slimefactory",
+      "kind": "implemented",
+      "title": "ポイント付与",
+      "summary": "ポイント付与の動作を確認。",
+      "tags": [
+        "ポイント"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-02T07:47:05Z",
+      "updatedAt": "2026-12-02T07:47:05Z"
+    }
+  ],
+  "changes": [
+    {
+      "id": "change-7b63c0fe6e012bd04d27ee4827031a24",
+      "at": "2026-12-04T00:35:38.848Z",
+      "targetIds": [
+        "hanahai-bgm-and-effects",
+        "hanahai-biyori",
+        "hanahai-difficulty",
+        "hanahai-flower-art",
+        "hanahai-tile-tap-sound",
+        "slimefactory",
+        "slimefactory-points",
+        "slimefactory-stone-transport"
+      ],
+      "kind": "patch",
+      "summary": "花牌日和：summary=\"基本プレイを確認。花牌の絵柄を追加し、難易度設定も動作確認済み。\" / next=\"BGMと効果音の制作・調整。エンドレスステージは引き続き検討。\"、SlimeFactory：summary=\"ライン増設・改善提案に加え、石素材の運搬とポイント付与の動作を確認。\"、花牌の絵柄追加：kind=\"implemented\" / title=\"花牌の絵柄追加\" / summary=\"花牌の絵柄を追加済み。\" / tags=[\"花牌\",\"素材\"] / state=\"active\"、難易度設定：kind=\"implemented\" / title=\"難易度設定\" / summary=\"設定画面から難易度を変更できることを確認。\" / tags=[\"難易度\",\"設定\"] / state=\"active\"、牌のタップ音：kind=\"tuning\" / title=\"牌のタップ音\" / summary=\"牌を置く短い音を調整中。音の立ち上がりに入るノイズを抑える。\" / tags=[\"効果音\"] / state=\"active\"、BGMと残りの効果音：kind=\"planned\" / title=\"BGMと残りの効果音\" / summary=\"和楽器とピアノを使ったBGM、牌の消去音とクリア音を用意する予定。\" / tags=[\"BGM\",\"効果音\"] / state=\"active\"、石素材の運搬：kind=\"implemented\" / title=\"石素材の運搬\" / summary=\"スライムが石素材を運ぶ動作を確認。\" / tags=[\"素材\",\"運搬\"] / state=\"active\"、ポイント付与：kind=\"implemented\" / title=\"ポイント付与\" / summary=\"ポイント付与の動作を確認。\" / tags=[\"ポイント\"] / state=\"active\"",
+      "patchHash": "7b63c0fe6e012bd04d27ee4827031a24150ea4f34a34e73fd32eaeee608a9a49"
+    }
+  ]
 }
