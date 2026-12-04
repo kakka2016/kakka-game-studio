@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "updatedAt": "2026-12-01T14:44:24Z",
+  "apps": [
+    {
+      "id": "night-block",
+      "name": "夜空のブロック崩し",
+      "aliases": [],
+      "status": "released",
+      "summary": "羊ブロックとオルゴールBGMのブロック崩し。広告なし。",
+      "next": "ストアの反応を確認する",
+      "revision": 1
+    },
+    {
+      "id": "slime-sort",
+      "name": "Slime Sort Puzzle",
+      "aliases": [],
+      "status": "released",
+      "summary": "スライムの並べ替えパズル。魔女の立ち絵、BGM・効果音あり。",
+      "next": "宣伝動画とストア分析を続ける",
+      "revision": 1
+    },
+    {
+      "id": "lumina",
+      "name": "LUMINA 光の庭",
+      "aliases": [
+        "新作ブロックパズル"
+      ],
+      "status": "released",
+      "summary": "広告と追加5手の動作確認済み",
+      "next": "公開後の確認",
+      "revision": 1
+    },
+    {
+      "id": "slimefactory",
+      "name": "SlimeFactory",
+      "aliases": [
+        "異世界工場長"
+      ],
+      "status": "development",
+      "summary": "ライン増設・改善提案の動作確認済み",
+      "next": "会話イベントと研究開発",
+      "revision": 1
+    },
+    {
+      "id": "fx-prediction",
+      "name": "FX予測アプリ",
+      "aliases": [],
+      "status": "planning",
+      "summary": "為替ニュースと予測を日記風に表示するアプリ構想。",
+      "next": "画面構成と注意書きを整理",
+      "revision": 1
+    },
+    {
+      "id": "interactive-novel",
+      "name": "インタラクティブ小説",
+      "aliases": [],
+      "status": "planning",
+      "summary": "10ターンの異世界物語。HPと複数エンディングを構想。",
+      "next": "現在の実装状況を確認",
+      "revision": 1
+    },
+    {
+      "id": "risepop",
+      "name": "RisePop",
+      "aliases": [],
+      "status": "released",
+      "summary": "広告表示確認済み",
+      "next": "公開後の確認",
+      "revision": 1
+    },
+    {
+      "id": "hanahai-biyori",
+      "name": "花牌日和",
+      "aliases": [],
+      "status": "development",
+      "summary": "基本プレイ確認済み",
+      "next": "牌の絵柄とエンドレスステージ",
+      "revision": 1
+    },
+    {
+      "id": "hiyori-stock-lab",
+      "name": "Hiyori Stock Lab / FX",
+      "aliases": [],
+      "status": "development",
+      "summary": "実機確認済み",
+      "next": "キャラクター画像の差し替え",
+      "revision": 1
+    },
+    {
+      "id": "cranelab",
+      "name": "CraneLab",
+      "aliases": [],
+      "status": "development",
+      "summary": "リング持ち上げ動作確認済み",
+      "next": "演出の仕上げ",
+      "revision": 1
+    },
+    {
+      "id": "chapter-rpg",
+      "name": "章立てRPG",
+      "aliases": [],
+      "status": "on_hold",
+      "summary": "共通会話システムを活用する長編RPG案",
+      "next": "既存作品完成後に検討",
+      "revision": 1
+    },
+    {
+      "id": "tsum-puzzle",
+      "name": "ツムツム風パズル",
+      "aliases": [],
+      "status": "on_hold",
+      "summary": "簡単操作のパズル案",
+      "next": "既存作品完成後に検討",
+      "revision": 1
+    }
+  ],
+  "entries": [],
+  "changes": []
+}

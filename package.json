@@ -1,0 +1,11 @@
+{
+  "name": "kakka-game-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node scripts/studio.mjs validate",
+    "start": "node scripts/preview.mjs",
+    "preview:lan": "node scripts/preview.mjs --lan"
+  }
+}
