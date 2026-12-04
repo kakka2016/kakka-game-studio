@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
-  "updatedAt": "2026-12-04T00:35:38.848Z",
+  "revision": 3,
+  "updatedAt": "2026-12-04T10:31:17.829Z",
   "apps": [
     {
       "id": "night-block",
@@ -114,6 +114,15 @@
       "summary": "簡単操作のパズル案",
       "next": "既存作品完成後に検討",
       "revision": 1
+    },
+    {
+      "id": "ai-group-chat",
+      "name": "AIグループチャットアプリ",
+      "aliases": [],
+      "status": "planning",
+      "summary": "複数のAIキャラクターと雑談やゲームの企画会議ができるグループチャットの構想。",
+      "next": "名前での呼び分けと、会話を止める操作の試作を検討。",
+      "revision": 1
     }
   ],
   "entries": [
@@ -223,6 +232,16 @@
       "kind": "patch",
       "summary": "花牌日和：summary=\"基本プレイを確認。花牌の絵柄を追加し、難易度設定も動作確認済み。\" / next=\"BGMと効果音の制作・調整。エンドレスステージは引き続き検討。\"、SlimeFactory：summary=\"ライン増設・改善提案に加え、石素材の運搬とポイント付与の動作を確認。\"、花牌の絵柄追加：kind=\"implemented\" / title=\"花牌の絵柄追加\" / summary=\"花牌の絵柄を追加済み。\" / tags=[\"花牌\",\"素材\"] / state=\"active\"、難易度設定：kind=\"implemented\" / title=\"難易度設定\" / summary=\"設定画面から難易度を変更できることを確認。\" / tags=[\"難易度\",\"設定\"] / state=\"active\"、牌のタップ音：kind=\"tuning\" / title=\"牌のタップ音\" / summary=\"牌を置く短い音を調整中。音の立ち上がりに入るノイズを抑える。\" / tags=[\"効果音\"] / state=\"active\"、BGMと残りの効果音：kind=\"planned\" / title=\"BGMと残りの効果音\" / summary=\"和楽器とピアノを使ったBGM、牌の消去音とクリア音を用意する予定。\" / tags=[\"BGM\",\"効果音\"] / state=\"active\"、石素材の運搬：kind=\"implemented\" / title=\"石素材の運搬\" / summary=\"スライムが石素材を運ぶ動作を確認。\" / tags=[\"素材\",\"運搬\"] / state=\"active\"、ポイント付与：kind=\"implemented\" / title=\"ポイント付与\" / summary=\"ポイント付与の動作を確認。\" / tags=[\"ポイント\"] / state=\"active\"",
       "patchHash": "7b63c0fe6e012bd04d27ee4827031a24150ea4f34a34e73fd32eaeee608a9a49"
+    },
+    {
+      "id": "change-572770986df79c19ead18584e268882c",
+      "at": "2026-12-04T10:31:17.829Z",
+      "targetIds": [
+        "ai-group-chat"
+      ],
+      "kind": "patch",
+      "summary": "AIグループチャットアプリ：name=\"AIグループチャットアプリ\" / aliases=[] / status=\"planning\" / summary=\"複数のAIキャラクターと雑談やゲームの企画会議ができるグループチャットの構想。\" / next=\"名前での呼び分けと、会話を止める操作の試作を検討。\"",
+      "patchHash": "572770986df79c19ead18584e268882c471499553601b5ce4844564bf0fbb35d"
     }
   ]
 }
