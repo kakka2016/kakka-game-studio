@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
-  "updatedAt": "2026-12-04T10:31:17.829Z",
+  "revision": 4,
+  "updatedAt": "2026-12-09T08:25:55.787Z",
   "apps": [
     {
       "id": "night-block",
@@ -119,10 +119,10 @@
       "id": "ai-group-chat",
       "name": "AIグループチャットアプリ",
       "aliases": [],
-      "status": "planning",
-      "summary": "複数のAIキャラクターと雑談やゲームの企画会議ができるグループチャットの構想。",
-      "next": "名前での呼び分けと、会話を止める操作の試作を検討。",
-      "revision": 1
+      "status": "development",
+      "summary": "複数のAIキャラクターと雑談や企画会議ができるアプリを試作中。iPhoneで3つのAIキャラクターが最後まで応答することを確認。",
+      "next": "複数ラウンドの議論と、賛否の理由を表示する画面を実機で検証。",
+      "revision": 2
     }
   ],
   "entries": [
@@ -242,6 +242,16 @@
       "kind": "patch",
       "summary": "AIグループチャットアプリ：name=\"AIグループチャットアプリ\" / aliases=[] / status=\"planning\" / summary=\"複数のAIキャラクターと雑談やゲームの企画会議ができるグループチャットの構想。\" / next=\"名前での呼び分けと、会話を止める操作の試作を検討。\"",
       "patchHash": "572770986df79c19ead18584e268882c471499553601b5ce4844564bf0fbb35d"
+    },
+    {
+      "id": "change-0053139ea564d9cb8053e52c363cf143",
+      "at": "2026-12-09T08:25:55.787Z",
+      "targetIds": [
+        "ai-group-chat"
+      ],
+      "kind": "patch",
+      "summary": "AIグループチャットアプリ：status=\"development\" / summary=\"複数のAIキャラクターと雑談や企画会議ができるアプリを試作中。iPhoneで3つのAIキャラクターが最後まで応答することを確認。\" / next=\"複数ラウンドの議論と、賛否の理由を表示する画面を実機で検証。\"",
+      "patchHash": "0053139ea564d9cb8053e52c363cf1433283b4a37e4bb42e756238deb0c2bb16"
     }
   ]
 }
