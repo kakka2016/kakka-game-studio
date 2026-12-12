@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
-  "updatedAt": "2026-12-11T21:44:27.582Z",
+  "revision": 6,
+  "updatedAt": "2026-12-12T10:10:53.408Z",
   "apps": [
     {
       "id": "night-block",
@@ -75,9 +75,9 @@
       "name": "花牌日和",
       "aliases": [],
       "status": "development",
-      "summary": "基本プレイを確認。花牌の絵柄を追加し、難易度設定も動作確認済み。",
-      "next": "BGMと効果音の制作・調整。エンドレスステージは引き続き検討。",
-      "revision": 2
+      "summary": "基本プレイ、花牌の絵柄追加、難易度設定に加え、BGMと効果音の実機動作を確認。",
+      "next": "バナー広告の実装とApp Store公開準備。",
+      "revision": 3
     },
     {
       "id": "hiyori-stock-lab",
@@ -159,31 +159,31 @@
     {
       "id": "hanahai-tile-tap-sound",
       "appId": "hanahai-biyori",
-      "kind": "tuning",
+      "kind": "implemented",
       "title": "牌のタップ音",
-      "summary": "牌を置く短い音を調整中。音の立ち上がりに入るノイズを抑える。",
+      "summary": "ノイズを除いた短い牌のタップ音を実機で確認。",
       "tags": [
         "効果音"
       ],
       "state": "active",
-      "revision": 1,
+      "revision": 2,
       "createdAt": "2026-12-03T07:15:45Z",
-      "updatedAt": "2026-12-03T07:15:45Z"
+      "updatedAt": "2026-12-12T10:10:53.408Z"
     },
     {
       "id": "hanahai-bgm-and-effects",
       "appId": "hanahai-biyori",
-      "kind": "planned",
+      "kind": "implemented",
       "title": "BGMと残りの効果音",
-      "summary": "和楽器とピアノを使ったBGM、牌の消去音とクリア音を用意する予定。",
+      "summary": "BGM、牌の消去音とクリア音を追加し、実機で動作確認。",
       "tags": [
         "BGM",
         "効果音"
       ],
       "state": "active",
-      "revision": 1,
+      "revision": 2,
       "createdAt": "2026-12-03T07:15:45Z",
-      "updatedAt": "2026-12-03T07:15:45Z"
+      "updatedAt": "2026-12-12T10:10:53.408Z"
     },
     {
       "id": "slimefactory-stone-transport",
@@ -262,6 +262,18 @@
       "kind": "patch",
       "summary": "AIグループチャットアプリ：summary=\"複数のAIキャラクターと雑談や企画会議ができるアプリを試作中。iPhoneで複数ラウンドの議論、議案の改訂・再投票、投票履歴の保持を確認。\" / next=\"企画会議の議事録を自動で下書きし、結果の確認や再検討ができるかを実機で検証。\"",
       "patchHash": "6f3016c73296c6a5dbdd541c35187169b8eeabddcd27990e0cb89d80387d5a50"
+    },
+    {
+      "id": "change-225c93c668faf9ed680447d1a03a8cb7",
+      "at": "2026-12-12T10:10:53.408Z",
+      "targetIds": [
+        "hanahai-bgm-and-effects",
+        "hanahai-biyori",
+        "hanahai-tile-tap-sound"
+      ],
+      "kind": "patch",
+      "summary": "花牌日和：summary=\"基本プレイ、花牌の絵柄追加、難易度設定に加え、BGMと効果音の実機動作を確認。\" / next=\"バナー広告の実装とApp Store公開準備。\"、牌のタップ音：kind=\"implemented\" / summary=\"ノイズを除いた短い牌のタップ音を実機で確認。\"、BGMと残りの効果音：kind=\"implemented\" / summary=\"BGM、牌の消去音とクリア音を追加し、実機で動作確認。\"",
+      "patchHash": "225c93c668faf9ed680447d1a03a8cb7c310b37dc8801b806eba7c224d75f99b"
     }
   ]
 }
