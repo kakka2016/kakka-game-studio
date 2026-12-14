@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
-  "updatedAt": "2026-12-12T10:10:53.408Z",
+  "revision": 7,
+  "updatedAt": "2026-12-14T12:20:06.064Z",
   "apps": [
     {
       "id": "night-block",
@@ -123,6 +123,15 @@
       "summary": "複数のAIキャラクターと雑談や企画会議ができるアプリを試作中。iPhoneで複数ラウンドの議論、議案の改訂・再投票、投票履歴の保持を確認。",
       "next": "企画会議の議事録を自動で下書きし、結果の確認や再検討ができるかを実機で検証。",
       "revision": 3
+    },
+    {
+      "id": "brick-impact",
+      "name": "BRICK IMPACT",
+      "aliases": [],
+      "status": "development",
+      "summary": "昔の喫茶店のテーブル型ゲーム機をイメージしたレトロなブロック崩し。シンプルな操作と爽快感、動画広告に中断されず遊べる設計を目指す。3モードの試作版Ver.0.1を実装し、シミュレータで基本動作を確認。",
+      "next": "iPhone実機でパドルの追従、ボールの反射・速度、IMPACTボタンの操作性を確認・調整し、正式な素材と音源、上部バナー広告を整える。",
+      "revision": 1
     }
   ],
   "entries": [
@@ -213,6 +222,66 @@
       "revision": 1,
       "createdAt": "2026-12-02T07:47:05Z",
       "updatedAt": "2026-12-02T07:47:05Z"
+    },
+    {
+      "id": "brick-impact-three-modes",
+      "appId": "brick-impact",
+      "kind": "implemented",
+      "title": "3モードの試作",
+      "summary": "クラシック（左右操作）、フリー（上下左右操作・簡易ボス戦）、エンドレス（下降するブロック・ハイスコア）を試作し、シミュレータで3モードへの遷移を確認。実機未確認。",
+      "tags": [
+        "モード",
+        "試作"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-14T03:31:41Z",
+      "updatedAt": "2026-12-14T03:31:41Z"
+    },
+    {
+      "id": "brick-impact-impact-items",
+      "appId": "brick-impact",
+      "kind": "implemented",
+      "title": "IMPACTと特殊アイテム",
+      "summary": "巨大パドル、マルチボール、貫通ボールを試作。IMPACTは上部ボタン・2本指・自動発動に対応し、シミュレータでクラシックのゲージ蓄積を確認。",
+      "tags": [
+        "操作",
+        "アイテム"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-14T03:31:41Z",
+      "updatedAt": "2026-12-14T03:31:41Z"
+    },
+    {
+      "id": "brick-impact-retro-title-settings",
+      "appId": "brick-impact",
+      "kind": "implemented",
+      "title": "レトロなタイトルと設定",
+      "summary": "テーブル筐体風タイトル、起動・ズーム演出、設定保存と一時停止を試作。グラフィック・音源は仮素材。",
+      "tags": [
+        "演出",
+        "設定"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-14T03:31:41Z",
+      "updatedAt": "2026-12-14T03:31:41Z"
+    },
+    {
+      "id": "brick-impact-device-tuning",
+      "appId": "brick-impact",
+      "kind": "planned",
+      "title": "実機テストと操作性調整",
+      "summary": "パドルの追従、反射角・速度、IMPACTボタンの位置を調整予定。フリーのボス到達時間、エンドレスのブロック下降速度も検証する。",
+      "tags": [
+        "実機テスト",
+        "調整"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-14T03:31:41Z",
+      "updatedAt": "2026-12-14T03:31:41Z"
     }
   ],
   "changes": [
@@ -274,6 +343,20 @@
       "kind": "patch",
       "summary": "花牌日和：summary=\"基本プレイ、花牌の絵柄追加、難易度設定に加え、BGMと効果音の実機動作を確認。\" / next=\"バナー広告の実装とApp Store公開準備。\"、牌のタップ音：kind=\"implemented\" / summary=\"ノイズを除いた短い牌のタップ音を実機で確認。\"、BGMと残りの効果音：kind=\"implemented\" / summary=\"BGM、牌の消去音とクリア音を追加し、実機で動作確認。\"",
       "patchHash": "225c93c668faf9ed680447d1a03a8cb7c310b37dc8801b806eba7c224d75f99b"
+    },
+    {
+      "id": "change-764d5682d194e7c60b72931b58b0ac1b",
+      "at": "2026-12-14T12:20:06.064Z",
+      "targetIds": [
+        "brick-impact",
+        "brick-impact-device-tuning",
+        "brick-impact-impact-items",
+        "brick-impact-retro-title-settings",
+        "brick-impact-three-modes"
+      ],
+      "kind": "patch",
+      "summary": "BRICK IMPACT：name=\"BRICK IMPACT\" / aliases=[] / status=\"development\" / summary=\"昔の喫茶店のテーブル型ゲーム機をイメージしたレトロなブロック崩し。シンプルな操作と爽快感、動画広告に中断されず遊べる設計を目指す。3モードの試作版Ver.0.1を実装し、シミュレータで基本動作を確認。\" / next=\"iPhone実機でパドルの追従、ボールの反射・速度、IMPACTボタンの操作性を確認・調整し、正式な素材と音源、上部バナー広告を整える。\"、3モードの試作：kind=\"implemented\" / title=\"3モードの試作\" / summary=\"クラシック（左右操作）、フリー（上下左右操作・簡易ボス戦）、エンドレス（下降するブロック・ハイスコア）を試作し、シミュレータで3モードへの遷移を確認。実機未確認。\" / tags=[\"モード\",\"試作\"] / state=\"active\"、IMPACTと特殊アイテム：kind=\"implemented\" / title=\"IMPACTと特殊アイテム\" / summary=\"巨大パドル、マルチボール、貫通ボールを試作。IMPACTは上部ボタン・2本指・自動発動に対応し、シミュレータでクラシックのゲージ蓄積を確認。\" / tags=[\"操作\",\"アイテム\"] / state=\"active\"、レトロなタイトルと設定：kind=\"implemented\" / title=\"レトロなタイトルと設定\" / summary=\"テーブル筐体風タイトル、起動・ズーム演出、設定保存と一時停止を試作。グラフィック・音源は仮素材。\" / tags=[\"演出\",\"設定\"] / state=\"active\"、実機テストと操作性調整：kind=\"planned\" / title=\"実機テストと操作性調整\" / summary=\"パドルの追従、反射角・速度、IMPACTボタンの位置を調整予定。フリーのボス到達時間、エンドレスのブロック下降速度も検証する。\" / tags=[\"実機テスト\",\"調整\"] / state=\"active\"",
+      "patchHash": "764d5682d194e7c60b72931b58b0ac1b438be594723eba81a73348a9a5818c2f"
     }
   ]
 }
