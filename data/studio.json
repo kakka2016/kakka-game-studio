@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 7,
-  "updatedAt": "2026-12-14T12:20:06.064Z",
+  "revision": 8,
+  "updatedAt": "2026-12-15T10:19:07.286Z",
   "apps": [
     {
       "id": "night-block",
@@ -129,9 +129,9 @@
       "name": "BRICK IMPACT",
       "aliases": [],
       "status": "development",
-      "summary": "昔の喫茶店のテーブル型ゲーム機をイメージしたレトロなブロック崩し。シンプルな操作と爽快感、動画広告に中断されず遊べる設計を目指す。3モードの試作版Ver.0.1を実装し、シミュレータで基本動作を確認。",
-      "next": "iPhone実機でパドルの追従、ボールの反射・速度、IMPACTボタンの操作性を確認・調整し、正式な素材と音源、上部バナー広告を整える。",
-      "revision": 1
+      "summary": "昔の喫茶店のテーブル型ゲーム機をイメージしたレトロなブロック崩し。シンプルな操作と爽快感、動画広告に中断されず遊べる設計を目指す。iPhoneでFREE・ENDLESSをプレイし、パドルの見やすさ改善を確認。Ver.0.3で処理の軽量化、IMPACTの方向調整とFREE専用BGM2曲を追加。修正版の実機検証はこれから。",
+      "next": "Ver.0.3の動作・IMPACT・BGMを実機で確認し、特殊アイテムやFREEのステージ・ボス演出、正式素材と上部バナー広告を整える。",
+      "revision": 2
     }
   ],
   "entries": [
@@ -228,30 +228,30 @@
       "appId": "brick-impact",
       "kind": "implemented",
       "title": "3モードの試作",
-      "summary": "クラシック（左右操作）、フリー（上下左右操作・簡易ボス戦）、エンドレス（下降するブロック・ハイスコア）を試作し、シミュレータで3モードへの遷移を確認。実機未確認。",
+      "summary": "クラシック（左右操作）、フリー（上下左右操作・簡易ボス戦）、エンドレス（下降するブロック・ハイスコア）を試作。シミュレータで3モードへの遷移を確認し、iPhoneでフリー・エンドレスをプレイ。",
       "tags": [
         "モード",
         "試作"
       ],
       "state": "active",
-      "revision": 1,
+      "revision": 2,
       "createdAt": "2026-12-14T03:31:41Z",
-      "updatedAt": "2026-12-14T03:31:41Z"
+      "updatedAt": "2026-12-15T10:19:07.286Z"
     },
     {
       "id": "brick-impact-impact-items",
       "appId": "brick-impact",
       "kind": "implemented",
       "title": "IMPACTと特殊アイテム",
-      "summary": "巨大パドル、マルチボール、貫通ボールを試作。IMPACTは上部ボタン・2本指・自動発動に対応し、シミュレータでクラシックのゲージ蓄積を確認。",
+      "summary": "巨大パドル、マルチボール、貫通ボールを試作。IMPACTは上部ボタン・2本指・自動発動に対応。Ver.0.3でボールの進行方向を引き継ぐ発動を実装し、修正版の実機動作は未確認。",
       "tags": [
         "操作",
         "アイテム"
       ],
       "state": "active",
-      "revision": 1,
+      "revision": 2,
       "createdAt": "2026-12-14T03:31:41Z",
-      "updatedAt": "2026-12-14T03:31:41Z"
+      "updatedAt": "2026-12-15T10:19:07.286Z"
     },
     {
       "id": "brick-impact-retro-title-settings",
@@ -271,17 +271,63 @@
     {
       "id": "brick-impact-device-tuning",
       "appId": "brick-impact",
-      "kind": "planned",
+      "kind": "tuning",
       "title": "実機テストと操作性調整",
-      "summary": "パドルの追従、反射角・速度、IMPACTボタンの位置を調整予定。フリーのボス到達時間、エンドレスのブロック下降速度も検証する。",
+      "summary": "パドルの位置を上げ、iPhoneで見やすさの改善を確認。多くのボール・アイテムが重なる際の処理を軽量化したが、修正版の実機での滑らかさ、反射角・速度、IMPACTの操作性は確認予定。 フリーのボス到達時間、エンドレスのブロック下降速度も検証する。",
       "tags": [
         "実機テスト",
         "調整"
       ],
       "state": "active",
-      "revision": 1,
+      "revision": 2,
       "createdAt": "2026-12-14T03:31:41Z",
-      "updatedAt": "2026-12-14T03:31:41Z"
+      "updatedAt": "2026-12-15T10:19:07.286Z"
+    },
+    {
+      "id": "brick-impact-free-bgm",
+      "appId": "brick-impact",
+      "kind": "implemented",
+      "title": "FREE専用BGM",
+      "summary": "通常戦とボス戦の専用BGM2曲を追加し、ループ・切り替え・再開・停止の動作を開発環境で確認。実機での音量と切り替えは未確認。",
+      "tags": [
+        "BGM",
+        "FREE"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-15T06:45:42Z",
+      "updatedAt": "2026-12-15T06:45:42Z"
+    },
+    {
+      "id": "brick-impact-additional-items",
+      "appId": "brick-impact",
+      "kind": "idea",
+      "title": "特殊アイテムの追加案",
+      "summary": "バリアとマグネットを検討。クラシック・エンドレスの進行に応じて爆弾ブロックが登場する仕組みを構想中。",
+      "tags": [
+        "アイテム",
+        "企画"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-15T06:45:42Z",
+      "updatedAt": "2026-12-15T06:45:42Z"
+    },
+    {
+      "id": "brick-impact-free-stage-expansion",
+      "appId": "brick-impact",
+      "kind": "idea",
+      "title": "FREEのステージ・ボス拡張案",
+      "summary": "スクロールで敵やブロックが入れ替わる複数ステージ、敵・ボスのグラフィック、攻撃の変化、暗転と静寂からボス戦のBGMが始まる登場演出を構想中。",
+      "tags": [
+        "FREE",
+        "企画",
+        "演出"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-15T06:45:42Z",
+      "updatedAt": "2026-12-15T06:45:42Z"
     }
   ],
   "changes": [
@@ -357,6 +403,22 @@
       "kind": "patch",
       "summary": "BRICK IMPACT：name=\"BRICK IMPACT\" / aliases=[] / status=\"development\" / summary=\"昔の喫茶店のテーブル型ゲーム機をイメージしたレトロなブロック崩し。シンプルな操作と爽快感、動画広告に中断されず遊べる設計を目指す。3モードの試作版Ver.0.1を実装し、シミュレータで基本動作を確認。\" / next=\"iPhone実機でパドルの追従、ボールの反射・速度、IMPACTボタンの操作性を確認・調整し、正式な素材と音源、上部バナー広告を整える。\"、3モードの試作：kind=\"implemented\" / title=\"3モードの試作\" / summary=\"クラシック（左右操作）、フリー（上下左右操作・簡易ボス戦）、エンドレス（下降するブロック・ハイスコア）を試作し、シミュレータで3モードへの遷移を確認。実機未確認。\" / tags=[\"モード\",\"試作\"] / state=\"active\"、IMPACTと特殊アイテム：kind=\"implemented\" / title=\"IMPACTと特殊アイテム\" / summary=\"巨大パドル、マルチボール、貫通ボールを試作。IMPACTは上部ボタン・2本指・自動発動に対応し、シミュレータでクラシックのゲージ蓄積を確認。\" / tags=[\"操作\",\"アイテム\"] / state=\"active\"、レトロなタイトルと設定：kind=\"implemented\" / title=\"レトロなタイトルと設定\" / summary=\"テーブル筐体風タイトル、起動・ズーム演出、設定保存と一時停止を試作。グラフィック・音源は仮素材。\" / tags=[\"演出\",\"設定\"] / state=\"active\"、実機テストと操作性調整：kind=\"planned\" / title=\"実機テストと操作性調整\" / summary=\"パドルの追従、反射角・速度、IMPACTボタンの位置を調整予定。フリーのボス到達時間、エンドレスのブロック下降速度も検証する。\" / tags=[\"実機テスト\",\"調整\"] / state=\"active\"",
       "patchHash": "764d5682d194e7c60b72931b58b0ac1b438be594723eba81a73348a9a5818c2f"
+    },
+    {
+      "id": "change-b89710766a89afd4a43c20f63db2ca7d",
+      "at": "2026-12-15T10:19:07.286Z",
+      "targetIds": [
+        "brick-impact",
+        "brick-impact-additional-items",
+        "brick-impact-device-tuning",
+        "brick-impact-free-bgm",
+        "brick-impact-free-stage-expansion",
+        "brick-impact-impact-items",
+        "brick-impact-three-modes"
+      ],
+      "kind": "patch",
+      "summary": "BRICK IMPACT：summary=\"昔の喫茶店のテーブル型ゲーム機をイメージしたレトロなブロック崩し。シンプルな操作と爽快感、動画広告に中断されず遊べる設計を目指す。iPhoneでFREE・ENDLESSをプレイし、パドルの見やすさ改善を確認。Ver.0.3で処理の軽量化、IMPACTの方向調整とFREE専用BGM2曲を追加。修正版の実機検証はこれから。\" / next=\"Ver.0.3の動作・IMPACT・BGMを実機で確認し、特殊アイテムやFREEのステージ・ボス演出、正式素材と上部バナー広告を整える。\"、3モードの試作：summary=\"クラシック（左右操作）、フリー（上下左右操作・簡易ボス戦）、エンドレス（下降するブロック・ハイスコア）を試作。シミュレータで3モードへの遷移を確認し、iPhoneでフリー・エンドレスをプレイ。\"、IMPACTと特殊アイテム：summary=\"巨大パドル、マルチボール、貫通ボールを試作。IMPACTは上部ボタン・2本指・自動発動に対応。Ver.0.3でボールの進行方向を引き継ぐ発動を実装し、修正版の実機動作は未確認。\"、実機テストと操作性調整：kind=\"tuning\" / summary=\"パドルの位置を上げ、iPhoneで見やすさの改善を確認。多くのボール・アイテムが重なる際の処理を軽量化したが、修正版の実機での滑らかさ、反射角・速度、IMPACTの操作性は確認予定。 フリーのボス到達時間、エンドレスのブロック下降速度も検証する。\"、FREE専用BGM：kind=\"implemented\" / title=\"FREE専用BGM\" / summary=\"通常戦とボス戦の専用BGM2曲を追加し、ループ・切り替え・再開・停止の動作を開発環境で確認。実機での音量と切り替えは未確認。\" / tags=[\"BGM\",\"FREE\"] / state=\"active\"、特殊アイテムの追加案：kind=\"idea\" / title=\"特殊アイテムの追加案\" / summary=\"バリアとマグネットを検討。クラシック・エンドレスの進行に応じて爆弾ブロックが登場する仕組みを構想中。\" / tags=[\"アイテム\",\"企画\"] / state=\"active\"、FREEのステージ・ボス拡張案：kind=\"idea\" / title=\"FREEのステージ・ボス拡張案\" / summary=\"スクロールで敵やブロックが入れ替わる複数ステージ、敵・ボスのグラフィック、攻撃の変化、暗転と静寂からボス戦のBGMが始まる登場演出を構想中。\" / tags=[\"FREE\",\"企画\",\"演出\"] / state=\"active\"",
+      "patchHash": "b89710766a89afd4a43c20f63db2ca7dda60adf29dc1468db4c910a38c7a934c"
     }
   ]
 }
