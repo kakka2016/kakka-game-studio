@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 9,
-  "updatedAt": "2026-12-17T12:26:37.052Z",
+  "revision": 10,
+  "updatedAt": "2026-12-18T10:23:00.016Z",
   "apps": [
     {
       "id": "night-block",
@@ -75,9 +75,9 @@
       "name": "花牌日和",
       "aliases": [],
       "status": "development",
-      "summary": "基本プレイ、花牌の絵柄追加、難易度設定に加え、BGMと効果音の実機動作を確認。",
-      "next": "バナー広告の実装とApp Store公開準備。",
-      "revision": 3
+      "summary": "基本プレイ、花牌の絵柄・難易度設定、BGM・効果音を確認済み。四季のクリア演出を追加し、App Store掲載用画像9枚を準備。初回公開に向け、広告なしの1.0（ビルド3）を作成し、iPhoneでゲームの動作を確認。",
+      "next": "広告なしでの初回公開に向けて、プライバシー申告を見直し、App Storeの再審査を準備する。バナー広告はプライバシー要件を確認した上で、後日の更新で検討する。",
+      "revision": 4
     },
     {
       "id": "hiyori-stock-lab",
@@ -184,15 +184,15 @@
       "appId": "hanahai-biyori",
       "kind": "implemented",
       "title": "BGMと残りの効果音",
-      "summary": "BGM、牌の消去音とクリア音を追加し、実機で動作確認。",
+      "summary": "BGM、牌の消去音とクリア音を追加。アプリ切り替え後に音が消える不具合を修正し、開発版の実機で音声の復帰を確認。",
       "tags": [
         "BGM",
         "効果音"
       ],
       "state": "active",
-      "revision": 2,
+      "revision": 3,
       "createdAt": "2026-12-03T07:15:45Z",
-      "updatedAt": "2026-12-12T10:10:53.408Z"
+      "updatedAt": "2026-12-18T10:23:00.016Z"
     },
     {
       "id": "slimefactory-stone-transport",
@@ -358,6 +358,36 @@
       "revision": 1,
       "createdAt": "2026-12-16T05:52:59Z",
       "updatedAt": "2026-12-16T12:57:25Z"
+    },
+    {
+      "id": "hanahai-seasonal-clear",
+      "appId": "hanahai-biyori",
+      "kind": "implemented",
+      "title": "四季のクリア演出",
+      "summary": "ステージクリア時に季節の花が舞う演出を追加。",
+      "tags": [
+        "演出",
+        "四季"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-12T15:43:42Z",
+      "updatedAt": "2026-12-12T15:43:42Z"
+    },
+    {
+      "id": "hanahai-ad-free-first-release",
+      "appId": "hanahai-biyori",
+      "kind": "implemented",
+      "title": "初回公開向けの広告なしビルド",
+      "summary": "初回公開向けの1.0（ビルド3）から広告を取り除き、iPhoneでプレイ・音声・セーブの動作を確認したと開発報告。配布用ビルドは作成済み。再審査の提出・公開は未確認。",
+      "tags": [
+        "公開準備",
+        "実機テスト"
+      ],
+      "state": "active",
+      "revision": 1,
+      "createdAt": "2026-12-17T09:16:01Z",
+      "updatedAt": "2026-12-17T09:16:01Z"
     }
   ],
   "changes": [
@@ -461,6 +491,19 @@
       "kind": "patch",
       "summary": "AIグループチャットアプリ：summary=\"複数のAIキャラクターと雑談や企画会議ができるアプリを試作中。iPhoneで複数ラウンドの議論、議案の改訂・再投票、投票履歴の保持を確認。3人が参加する長時間の雑談に加え、企画会議とディベートの動作を試した。\" / next=\"会議とディベートの入力文字数を見直し、長い会話での重要事項の保持と、指定した相手からの応答を改善する。投票が未取得のときの表示と議事録の動作も引き続き検証する。\"、グループ雑談・企画会議・ディベートのテスト：kind=\"implemented\" / title=\"グループ雑談・企画会議・ディベートのテスト\" / summary=\"3人が参加する長時間の雑談で会話の継続を確認。企画会議とディベートも試し、議論を進められることを確認した。すべての投票や議事録の動作は未確認。\" / tags=[\"会話\",\"テスト\"] / state=\"active\"、長文入力・会話の記憶と宛先：kind=\"tuning\" / title=\"長文入力・会話の記憶と宛先\" / summary=\"企画会議とディベートで長い指示を短縮する必要があった。入力文字数を見直し、過去の重要事項の保持と指定した相手への発言・応答も改善・検証する。\" / tags=[\"会話\",\"調整\"] / state=\"active\"",
       "patchHash": "0bfd6bd57d4b9b38b1614b5e2c37433bd9f3d1b20d43823fb4b614a3a97165da"
+    },
+    {
+      "id": "change-e73e85a92df7aa2cf04fff43818a812f",
+      "at": "2026-12-18T10:23:00.016Z",
+      "targetIds": [
+        "hanahai-ad-free-first-release",
+        "hanahai-bgm-and-effects",
+        "hanahai-biyori",
+        "hanahai-seasonal-clear"
+      ],
+      "kind": "patch",
+      "summary": "花牌日和：summary=\"基本プレイ、花牌の絵柄・難易度設定、BGM・効果音を確認済み。四季のクリア演出を追加し、App Store掲載用画像9枚を準備。初回公開に向け、広告なしの1.0（ビルド3）を作成し、iPhoneでゲームの動作を確認。\" / next=\"広告なしでの初回公開に向けて、プライバシー申告を見直し、App Storeの再審査を準備する。バナー広告はプライバシー要件を確認した上で、後日の更新で検討する。\"、四季のクリア演出：kind=\"implemented\" / title=\"四季のクリア演出\" / summary=\"ステージクリア時に季節の花が舞う演出を追加。\" / tags=[\"演出\",\"四季\"] / state=\"active\"、初回公開向けの広告なしビルド：kind=\"implemented\" / title=\"初回公開向けの広告なしビルド\" / summary=\"初回公開向けの1.0（ビルド3）から広告を取り除き、iPhoneでプレイ・音声・セーブの動作を確認したと開発報告。配布用ビルドは作成済み。再審査の提出・公開は未確認。\" / tags=[\"公開準備\",\"実機テスト\"] / state=\"active\"、BGMと残りの効果音：summary=\"BGM、牌の消去音とクリア音を追加。アプリ切り替え後に音が消える不具合を修正し、開発版の実機で音声の復帰を確認。\"",
+      "patchHash": "e73e85a92df7aa2cf04fff43818a812f17625c1c75c3da5bda5db80099a9bc3c"
     }
   ]
 }
